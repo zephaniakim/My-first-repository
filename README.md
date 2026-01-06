@@ -1,2 +1,2 @@
 software-engineering-portfolio# My-first-repository
-My first GitHub repository for learning and practice 
+A collection of my software engineering projects and practice work.
